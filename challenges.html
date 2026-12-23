@@ -1,11 +1,138 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Challenge Arena | CodeX-Ray</title><link rel="stylesheet" href="style.css"></head><body class="lab-page">
-<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">⌘</span> CodeX-Ray</a><span class="top-note">LAB 03 · CHALLENGE ARENA</span></header><main class="wrap lab-wrap">
-<div class="page-head"><a class="back" href="index.html">← Back to dashboard</a><h1>Challenge Arena</h1><p>Short missions to check what you understood. Read the code, think about the result and choose an answer.</p></div>
-<div class="toolbar"><div class="field"><label for="arenaLanguage">PROGRAMMING LANGUAGE</label><select id="arenaLanguage"><option>Python</option><option>C</option><option>Java</option></select></div><div class="field"><label>HOW TO PLAY</label><div class="stat">Read the example · Choose an answer · Check your reasoning</div></div></div><div class="stat-row"><div class="stat"><strong id="xp">0 XP</strong>Total XP</div><div class="stat"><strong id="rank">Rookie</strong>Your rank</div><div class="stat"><strong id="completed">0 / 12</strong>Missions completed</div></div><div class="progress"><span id="progress"></span></div>
-<div class="layout" style="margin-top:16px"><section class="panel"><div class="panel-head"><h2>Choose a mission</h2><span class="pill">12 MISSIONS</span></div><div class="mission-list" id="missionList"></div></section><section class="panel"><div class="panel-head"><h2 id="missionTitle">Mission 01</h2><span class="pill" id="level">EASY</span></div><p class="arena-question" id="question"></p><pre class="code" id="challengeCode"></pre><p class="muted" id="missionPrompt"></p><div class="choices" id="choices"></div><div class="controls"><button class="btn" id="hint">Show hint</button><button class="btn primary" id="check">Check answer</button><button class="btn" id="nextMission">Next mission →</button></div><p class="hint" id="hintArea"></p><div class="result" id="feedback">Choose an answer, then check it.</div></section></div>
-<nav class="lab-nav" aria-label="Lab navigation">
-  <a class="lab-nav-link previous" href="bugs.html">← Bug Hunter</a>
-  <span class="lab-nav-note">FINAL LAB / 03</span>
-  <a class="lab-nav-link dashboard" href="index.html">Dashboard ↑</a>
-</nav>
-<footer>Earn XP by learning. Replaying a completed mission will not add XP again.</footer></main><script src="app.js"></script><script src="challenges.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Arena | CodeX-Ray</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="lab-page">
+
+    <header class="topbar">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">⌘</span> CodeX-Ray
+        </a>
+        <span class="top-note">LAB 03 · CHALLENGE ARENA</span>
+    </header>
+
+    <main class="wrap lab-wrap">
+
+        <div class="page-head">
+            <a class="back" href="index.html">← Back to dashboard</a>
+            <h1>Challenge Arena</h1>
+            <p>Short missions to check what you understood. Read the code, think about the result and choose an answer.</p>
+        </div>
+
+        <div class="toolbar">
+
+            <div class="field">
+                <label for="arenaLanguage">PROGRAMMING LANGUAGE</label>
+                <select id="arenaLanguage">
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>Java</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>HOW TO PLAY</label>
+                <div class="stat">Read the example · Choose an answer · Check your reasoning</div>
+            </div>
+
+        </div>
+
+        <div class="stat-row">
+
+            <div class="stat">
+                <strong id="xp">0 XP</strong>
+                Total XP
+            </div>
+
+            <div class="stat">
+                <strong id="rank">Rookie</strong>
+                Your rank
+            </div>
+
+            <div class="stat">
+                <strong id="completed">0 / 12</strong>
+                Missions completed
+            </div>
+
+        </div>
+
+        <div class="progress">
+            <span id="progress"></span>
+        </div>
+
+        <div class="layout" style="margin-top:16px">
+
+            <section class="panel">
+
+                <div class="panel-head">
+                    <h2>Choose a mission</h2>
+                    <span class="pill">12 MISSIONS</span>
+                </div>
+
+                <div class="mission-list" id="missionList"></div>
+
+            </section>
+
+            <section class="panel">
+
+                <div class="panel-head">
+                    <h2 id="missionTitle">Mission 01</h2>
+                    <span class="pill" id="level">EASY</span>
+                </div>
+
+                <p class="arena-question" id="question"></p>
+
+                <pre class="code" id="challengeCode"></pre>
+
+                <p class="muted" id="missionPrompt"></p>
+
+                <div class="choices" id="choices"></div>
+
+                <div class="controls">
+                    <button class="btn" id="hint">Show hint</button>
+                    <button class="btn primary" id="check">Check answer</button>
+                    <button class="btn" id="nextMission">Next mission →</button>
+                </div>
+
+                <p class="hint" id="hintArea"></p>
+
+                <div class="result" id="feedback">
+                    Choose an answer, then check it.
+                </div>
+
+            </section>
+
+        </div>
+
+        <nav class="lab-nav" aria-label="Lab navigation">
+
+            <a class="lab-nav-link previous" href="bugs.html">
+                ← Bug Hunter
+            </a>
+
+            <span class="lab-nav-note">FINAL LAB / 03</span>
+
+            <a class="lab-nav-link dashboard" href="index.html">
+                Dashboard ↑
+            </a>
+
+        </nav>
+
+        <footer>
+            Earn XP by learning. Replaying a completed mission will not add XP again.
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+    <script src="challenges.js"></script>
+
+</body>
+
+</html>
