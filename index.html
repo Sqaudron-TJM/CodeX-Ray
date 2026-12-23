@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeX-Ray | Virtual Programming Lab</title><link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 20 20 37 3 20Z" fill="currentColor" opacity=".95"/><path d="m20 10 10 10-10 10L10 20Z" fill="#0a0d17"/><path d="m20 15 5 5-5 5-5-5Z" fill="#b9a4ff"/></svg></span><span>CODE<span class="brand-accent">XRAY</span></span></a>
+  <span class="top-note"><i></i> VIRTUAL PROGRAMMING LAB <b>/</b> BEGINNER TRACK</span>
+  <span class="xp-pill">✦ <strong id="headerXP">0</strong> XP</span>
+</header>
+<main class="wrap dashboard-wrap">
+  <section class="hero hero-dashboard">
+    <div class="hero-copy">
+      <p class="eyebrow">YOUR INTERACTIVE COMPUTER SCIENCE LAB</p>
+      <h1>Don't just read code.<br><span>See what it does.</span></h1>
+      <p>Explore memory. Challenge assumptions. Find the bug hiding in plain sight.</p>
+    </div>
+    <div class="hero-emblem" aria-hidden="true">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="emblem-diamond"><svg viewBox="0 0 100 100"><path d="M50 12 88 50 50 88 12 50Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="50" cy="30" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="50" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="70" cy="50" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="70" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="m50 38 12 12-12 12-12-12Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+      <span>CODE / TRACE / LEARN</span>
+    </div>
+  </section>
+  <section class="dashboard-stats">
+    <div class="dash-stat"><small>EXPERIMENTS COMPLETED</small><strong id="experimentCount">0</strong></div>
+    <div class="dash-stat"><small>BUGS DISCOVERED</small><strong id="bugCount">0</strong></div>
+    <div class="dash-stat"><small>LEARNING LEVEL</small><strong id="learningLevel">Code Rookie</strong></div>
+  </section>
+  <section class="lab-section">
+    <div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR LAB</p><h2>Where do you want to investigate?</h2></div><span>03 INTERACTIVE MODULES</span></div>
+    <div class="cards">
+      <a class="lab-card memory" href="memory.html">
+        <div class="card-top"><p class="eyebrow">LAB 01 / VISUALISATION</p><span class="card-icon">▦</span></div>
+        <div class="card-preview memory-preview"><div class="mini-code"><span>let score = 10;</span><span>score = score + 5;</span></div><div class="mini-memory"><small>MEMORY / LIVE</small><b>score <strong>15</strong></b></div></div>
+        <h2>Memory Explorer</h2><p>Watch variables and values change as a program runs, one step at a time.</p><span class="card-link">Explore memory <b>→</b></span>
+      </a>
+      <a class="lab-card bugs" href="bugs.html">
+        <div class="card-top"><p class="eyebrow">LAB 02 / ADVERSARIAL TESTING</p><span class="card-icon">⌁</span></div>
+        <div class="card-preview bug-preview"><div class="terminal-mini"><span>› input: [4, 4, 4]</span><em>! unexpected output</em><b>✓ bug exposed</b></div></div>
+        <h2>Bug Hunter</h2><p>Test edge cases, uncover mistakes and understand why a program fails.</p><span class="card-link">Find a bug <b>→</b></span>
+      </a>
+      <a class="lab-card arena" href="challenges.html">
+        <div class="card-top"><p class="eyebrow">LAB 03 / PRACTICE</p><span class="card-icon">✦</span></div>
+        <div class="card-preview arena-preview"><div class="arena-star">✦</div><div class="arena-steps"><span>01&nbsp; TRACE THE LOGIC</span><span>02&nbsp; SPOT THE PATTERN</span><span>03&nbsp; EARN YOUR XP</span></div></div>
+        <h2>Challenge Arena</h2><p>Take on short missions, check your reasoning and earn XP as you learn.</p><span class="card-link">Enter the arena <b>→</b></span>
+      </a>
+    </div>
+  </section>
+  <section class="how"><div><p class="eyebrow">YOUR LEARNING LOOP</p><h2>Think like a programmer.</h2></div><div class="how-grid"><div><b>01 / TRACE</b><p>Follow each instruction and see what changes.</p></div><div><b>02 / QUESTION</b><p>Try unusual inputs and challenge assumptions.</p></div><div><b>03 / MASTER</b><p>Practice, learn from mistakes and build confidence.</p></div></div></section>
+  <footer>CODEXRAY · MADE FOR CURIOUS BEGINNERS</footer>
+</main><script src="app.js"></script></body></html>

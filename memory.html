@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Memory Explorer | CodeX-Ray</title><link rel="stylesheet" href="style.css"></head><body class="lab-page">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">⌘</span> CodeX-Ray</a><span class="top-note">LAB 01 · MEMORY EXPLORER</span></header><main class="wrap lab-wrap">
+<div class="page-head"><a class="back" href="index.html">← Back to dashboard</a><h1>Memory Explorer</h1><p>Choose a language and a tiny program. Press Next Step to see how the computer follows each instruction.</p></div>
+<div class="toolbar"><div class="field"><label for="language">PROGRAMMING LANGUAGE</label><select id="language"><option>Python</option><option>C</option><option>Java</option></select></div><div class="field"><label for="program">CHOOSE A PROGRAM</label><select id="program"></select></div></div>
+<div class="layout"><section class="panel"><div class="panel-head"><h2>Source code <span class="code-hint">live step highlight</span></h2><span class="pill" id="concept">Variables</span></div><pre class="code" id="source"></pre><p class="explain" id="programIntro"></p></section>
+<section class="panel"><div class="panel-head"><h2>What's in memory?</h2><span class="pill" id="stepLabel">Step 0</span></div><div class="step-box"><div class="step-count" id="stepTitle">READY TO EXPLORE</div><p id="stepText">Choose a program, then press Next Step. The matching code line will light up as the program runs.</p></div><div class="memory-grid" id="memory"></div><div class="controls"><button class="btn" id="reset">↺ Restart</button><button class="btn primary" id="next">Next step →</button><button class="btn" id="all">Show all</button></div><p class="explain" id="takeaway">Tip: a variable is a named box that holds a value.</p></section></div>
+<nav class="lab-nav" aria-label="Lab navigation">
+  <a class="lab-nav-link dashboard" href="index.html">← Dashboard</a>
+  <span class="lab-nav-note">LAB 01 / 03</span>
+  <a class="lab-nav-link next" href="bugs.html">Next: Bug Hunter →</a>
+</nav>
+<footer>Memory Explorer uses guided examples. It visualises the idea; it is not a compiler.</footer></main><script src="app.js"></script><script src="memory.js"></script></body></html>
