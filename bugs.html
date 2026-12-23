@@ -1,12 +1,83 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Bug Hunter | CodeX-Ray</title><link rel="stylesheet" href="style.css"></head><body class="lab-page">
-<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">⌘</span> CodeX-Ray</a><span class="top-note">LAB 02 · BUG HUNTER</span></header><main class="wrap lab-wrap">
-<div class="page-head"><a class="back" href="index.html">← Back to dashboard</a><h1>Bug Hunter</h1><p>Choose a beginner program, study the code and try a test case. Can you spot what is wrong?</p></div>
-<div class="toolbar"><div class="field"><label for="language">PROGRAMMING LANGUAGE</label><select id="language"><option>Python</option><option>C</option><option>Java</option></select></div><div class="field"><label for="bugSelect">CHOOSE A BUG</label><select id="bugSelect"></select></div></div>
-<div class="layout"><section class="panel"><div class="panel-head"><h2>Program with a bug</h2><span class="pill" id="difficulty">BEGINNER</span></div><pre class="code" id="bugCode"></pre><p class="explain" id="bugIntro"></p><div class="controls"><button class="btn" id="hintBtn">Show hint</button><button class="btn" id="revealBtn">Reveal explanation</button></div><p class="hint" id="hintText"></p><div class="result" id="explanation" hidden></div></section>
-<section class="panel"><h2>Try a test case</h2><p class="muted" id="testPrompt">Choose a test input to see how the example behaves.</p><div class="field"><label for="testInput">TEST INPUT</label><input id="testInput" value="5, 2, 9, 1" autocomplete="off"></div><div class="controls"><button class="btn primary" id="runTest">Run test</button><button class="btn" id="sampleBtn">Use sample</button></div><div class="result" id="testResult">Your test result will appear here.</div><p class="explain" id="learningNote"></p></section></div>
-<nav class="lab-nav" aria-label="Lab navigation">
-  <a class="lab-nav-link previous" href="memory.html">← Memory Explorer</a>
-  <a class="lab-nav-link dashboard" href="index.html">Dashboard</a>
-  <a class="lab-nav-link next" href="challenges.html">Next: Challenge Arena →</a>
-</nav>
-<footer>Bug Hunter uses safe, built-in examples and test simulations. It does not run arbitrary code.</footer></main><script src="app.js"></script><script src="bugs.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Hunter | CodeX-Ray</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lab-page">
+    <header class="topbar">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">⌘</span> CodeX-Ray
+        </a>
+        <span class="top-note">LAB 02 · BUG HUNTER</span>
+    </header>
+
+    <main class="wrap lab-wrap">
+        <div class="page-head">
+            <a class="back" href="index.html">← Back to dashboard</a>
+            <h1>Bug Hunter</h1>
+            <p>Choose a beginner program, study the code and try a test case. Can you spot what is wrong?</p>
+        </div>
+
+        <div class="toolbar">
+            <div class="field">
+                <label for="language">PROGRAMMING LANGUAGE</label>
+                <select id="language">
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>Java</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="bugSelect">CHOOSE A BUG</label>
+                <select id="bugSelect"></select>
+            </div>
+        </div>
+
+        <div class="layout">
+            <section class="panel">
+                <div class="panel-head">
+                    <h2>Program with a bug</h2>
+                    <span class="pill" id="difficulty">BEGINNER</span>
+                </div>
+                <pre class="code" id="bugCode"></pre>
+                <p class="explain" id="bugIntro"></p>
+                <div class="controls">
+                    <button class="btn" id="hintBtn">Show hint</button>
+                    <button class="btn" id="revealBtn">Reveal explanation</button>
+                </div>
+                <p class="hint" id="hintText"></p>
+                <div class="result" id="explanation" hidden></div>
+            </section>
+
+            <section class="panel">
+                <h2>Try a test case</h2>
+                <p class="muted" id="testPrompt">Choose a test input to see how the example behaves.</p>
+                <div class="field">
+                    <label for="testInput">TEST INPUT</label>
+                    <input id="testInput" value="5, 2, 9, 1" autocomplete="off">
+                </div>
+                <div class="controls">
+                    <button class="btn primary" id="runTest">Run test</button>
+                    <button class="btn" id="sampleBtn">Use sample</button>
+                </div>
+                <div class="result" id="testResult">Your test result will appear here.</div>
+                <p class="explain" id="learningNote"></p>
+            </section>
+        </div>
+
+        <nav class="lab-nav" aria-label="Lab navigation">
+            <a class="lab-nav-link previous" href="memory.html">← Memory Explorer</a>
+            <a class="lab-nav-link dashboard" href="index.html">Dashboard</a>
+            <a class="lab-nav-link next" href="challenges.html">Next: Challenge Arena →</a>
+        </nav>
+
+        <footer>Bug Hunter uses safe, built-in examples and test simulations. It does not run arbitrary code.</footer>
+    </main>
+
+    <script src="app.js"></script>
+    <script src="bugs.js"></script>
+</body>
+</html>
